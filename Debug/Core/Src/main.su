@@ -1,0 +1,13 @@
+../Core/Src/main.c:83:5:main	96	static
+../Core/Src/main.c:166:6:SystemClock_Config	72	static
+../Core/Src/main.c:200:13:UART1_Print	16	static
+../Core/Src/main.c:205:6:MS7620_WaitAndCheck	160	static
+../Core/Src/main.c:233:6:MS7620_Init	32	static
+../Core/Src/main.c:259:19:MS7620_SetProximityMode	32	static
+../Core/Src/main.c:278:9:MS7620_ReadGesture	96	static
+../Core/Src/main.c:303:6:Fan_Init	32	static
+../Core/Src/main.c:330:6:Fan_SetState	16	static
+../Core/Src/main.c:362:6:Fan_Toggle	8	static
+../Core/Src/main.c:378:13:Fan_GetState	4	static
+../Core/Src/main.c:384:6:Fan_Stop	8	static
+../Core/Src/main.c:394:6:Error_Handler	4	static,ignoring_inline_asm
