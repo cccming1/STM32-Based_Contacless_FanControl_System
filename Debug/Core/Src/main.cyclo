@@ -1,0 +1,13 @@
+../Core/Src/main.c:83:5:main	4
+../Core/Src/main.c:166:6:SystemClock_Config	3
+../Core/Src/main.c:200:13:UART1_Print	1
+../Core/Src/main.c:205:6:MS7620_WaitAndCheck	3
+../Core/Src/main.c:233:6:MS7620_Init	1
+../Core/Src/main.c:259:19:MS7620_SetProximityMode	2
+../Core/Src/main.c:278:9:MS7620_ReadGesture	2
+../Core/Src/main.c:303:6:Fan_Init	1
+../Core/Src/main.c:330:6:Fan_SetState	5
+../Core/Src/main.c:362:6:Fan_Toggle	5
+../Core/Src/main.c:378:13:Fan_GetState	1
+../Core/Src/main.c:384:6:Fan_Stop	1
+../Core/Src/main.c:394:6:Error_Handler	1
