@@ -1,0 +1,7 @@
+
+# Local machine configuration and generated build files
+*.launch
+*.elf
+*.o
+Debug/
+Release/
